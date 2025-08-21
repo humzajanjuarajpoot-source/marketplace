@@ -1,0 +1,98 @@
+ .container{
+    display: flex;
+    flex-direction: column;
+    margin:auto;
+    margin-top: 200px;
+    background: #263043;
+    padding-bottom: 30px;
+    width: 600px;
+    border-radius: 10px;
+    
+ }
+ .logo{
+   text-align: center;
+     margin: 50px;
+    font-size: 55px;
+    background: #faf7f7;
+    font-weight: 800 ;
+    border-radius: 6px;
+    padding-bottom: 20px;
+ }
+ .header{
+    display: flex;
+    flex-direction: column;
+    align-items:center ;
+    gap: 9px;
+    width: 100% ;
+    margin-top: 0px;
+ }
+ .text{
+    color: #f8f4f4
+    ;
+    font-size: 40px;
+    font-weight: 700 ;
+    
+ }
+ .underline{
+    width: 61px;
+    height:6px;
+    background:#f9f8fc ;
+    border-radius: 9px;
+ }
+ .imputs{
+     margin-top: 55px;
+     display: flex;
+     flex-direction: column;
+     gap:25px;
+
+ }
+ .input{
+display: flex;
+align-items: center;
+margin: auto;
+width:480px;
+height: 80px;
+background: rgb(255, 255, 255, 0.2);;
+border-radius: 6px;
+
+ }
+ .input input{
+    height: 50px;
+    width: 400px;
+    background: transparent;
+    border: none;
+    outline: #636060;
+    font-size: 19px;
+ }
+ .forget-password{
+    padding-left: 62px;
+    margin-top:27px;
+    color:#797979;
+    font-size: 18px;
+ } 
+ .forget-password span{
+    color: #fcfbfd;
+    cursor: pointer; 
+ }
+ .submit-container{
+    display: flex;
+    gap: 30px;
+    margin: 60px auto;
+ } 
+ .submit{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 59px;
+    color: #080808;
+    background: #f4f4f5;
+    border-radius: 50px;
+    font-size: 19px;
+    font-weight: 19px;
+    cursor: pointer; 
+}
+.gray{
+   background: #eaeaea;
+   color: #676767;
+}

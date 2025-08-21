@@ -1,0 +1,62 @@
+.cotainer{
+    background: #d40505;
+    height: 100vh;
+
+}
+
+
+#sidebar{
+    grid-area: sidebar;
+    height:100%;
+    background-color: rgb(245, 5, 5);
+    overflow-y:auto;
+    transition: all 0.5s;
+    width: 250px;
+}
+.custom-menu{
+    font-size: 50px;
+   }
+.sidebar-title{
+    display:flex;
+    justify-content:space-between;
+    align-items: center;
+    padding: 10px 30px 30px 30px;
+    margin-bottom: 30px;
+    color: rgb(255, 255, 255);
+    background-color:rgb(185, 4, 4);
+    
+}
+.sidebar-title > span{
+    display:none;
+}
+.sidebar-brand{
+    margin-top:15px;
+    font-size:20px;
+    font-weight:700;
+}
+.sidebar-list{
+    padding: 0;
+    list-style-type: none; 
+}
+.sidebar-list-item{
+    padding: 20px 20px 20px 20px;
+    font-size:18px;
+}
+.sidebar-list-item:hover{
+background-color:rgb(255, 255, 255, 0.2);
+cursor: pointer;
+}
+.sidebar-list-item>a{
+    text-decoration: none;
+    color: #f80404;
+}
+.sidebar-responsive{
+    display: inline;
+    position:absolute;
+}
+.custom-icon {
+  font-size: 30px;     /* change icon size */
+  color: #f7f1f1;      /* change icon color */
+  margin-right: 8px;   /* add space between icon and text */
+  vertical-align: middle; /* align better with text */
+}
